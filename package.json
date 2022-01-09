@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "private": false,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "export": "next export",
     "lint": "next lint",
     "lint-fix": "next lint --fix"
@@ -20,6 +20,7 @@
     "@mui/lab": "^5.0.0-alpha.53",
     "@mui/material": "^5.0.6",
     "@mui/styles": "^5.0.2",
+    "axios": "^0.24.0",
     "chart.js": "^3.5.1",
     "date-fns": "^2.25.0",
     "formik": "^2.1.5",
